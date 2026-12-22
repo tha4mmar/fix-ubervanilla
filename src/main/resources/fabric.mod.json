@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "subtlyd_sift_fix",
+  "version": "${version}",
+  "name": "Subtly Dungeons x Sift Unbound Fix",
+  "description": "Evita il crash 'Cannot set property snow_layers' tra Subtly Dungeons e blocchi luminosi senza snow_layers (es. il portale di The Sift Unbound).",
+  "authors": ["Beyond the Overworld"],
+  "license": "LGPL-3.0-only",
+  "environment": "*",
+  "mixins": ["subtlyd_sift_fix.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3-",
+    "java": ">=25"
+  }
+}
